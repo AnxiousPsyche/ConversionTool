@@ -12,90 +12,83 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
+
     <title>Conversion Tool</title>
   </head>
+
   <body>
     <!-- ==============NAVBAR FOR DIFFERENT TOOLS================-->
-    <ul class="nav nav-tabs">
-      <li class="nav-item">
-        <a class="nav-link active" aria-current="page" href="#">Active</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#">Link</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#">Link</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-      </li>
-    </ul>
-
-    <!-- ==============form for different conversion================-->
-    <div class="row">
-      <div class="col">
-        <input
-          type="text"
-          class="form-control"
-          placeholder="First name"
-          aria-label="First name"
-        />
-      </div>
-      <div class="col">
-        <input
-          type="text"
-          class="form-control"
-          placeholder="Last name"
-          aria-label="Last name"
-        />
-      </div>
+    <div id="navContainer">
+      <ul class="nav nav-tabs ">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Length</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Temperature</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Area</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Volume</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Weight</a>
+        </li>
+      </ul>
     </div>
-    <div class="container px-4 text-center">
+    <!-- ==============form for different conversion================-->
+    <div id="rowContainer">
       <div class="row gx-5">
         <div class="col">
-          <div class="p-3">Custom column padding</div>
-          <select
-            class="form-select"
-            aria-label="Multiple select example"
-          >
-            <option selected>Open this select menu</option>
-            <option value="1">One</option>
-            <option value="2">Two</option>
-            <option value="3">Three</option>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="From"
+            aria-label="From"
+            id="fromValue"
+          />
+
+          <select class="form-select mt-2" size="11" aria-label="From Unit" id="fromUnit">
+            <option value="mi">Miles</option>
+            <option value="km">Kilometer</option>
+            <option value="hm">Hectometer</option>
+            <option value="dam">Decameter</option>
+            <option value="m">Meter</option>
+            <option value="yd">Yard</option>
+            <option value="dm">Decimeter</option>
+            <option value="in">Inch</option>
+            <option value="cm">Centimeter</option>
+            <option value="mm">Millimeter</option>
+            <option value="um">Micrometer</option>
           </select>
         </div>
         <div class="col">
-          <div class="p-3">Custom column padding</div>
-          <select
-            class="form-select"
-            aria-label="Multiple select example"
-          >
-            <option selected>Open this select menu</option>
-            <option value="1">One</option>
-            <option value="2">Two</option>
-            <option value="3">Three</option>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="To"
+            aria-label="To"
+            id="toValue"
+          />
+          <select class="form-select mt-2" size="11" aria-label="To unit" id="toUnit">
+            <option value="mi">Miles</option>
+            <option value="km">Kilometer</option>
+            <option value="hm">Hectometer</option>
+            <option value="dam">Decameter</option>
+            <option value="m">Meter</option>
+            <option value="yd">Yard</option>
+            <option value="dm">Decimeter</option>
+            <option value="in">Inch</option>
+            <option value="cm">Centimeter</option>
+            <option value="mm">Millimeter</option>
+            <option value="um">Micrometer</option>
           </select>
         </div>
       </div>
     </div>
 
-    <div id="container">
-      <form id="conversionForm">
-        <h1>Conversion Tool</h1>
-        <input type="number" id="textBox" value="0" /><br /><br />
-
-        <input type="radio" id="toFahrenheit" name="unit" />
-        <label for="toFahrenheit"> Celcius ➡️ Fahrenheit</label><br /><br />
-
-        <input type="radio" id="toCelcius" name="unit" />
-        <label for="toCelcius"> Fahrenheit ➡️ Celcius </label><br /><br />
-
-        <button type="button" onclick="convert()">submit</button>
-
-        <p id="result">Select a tool</p>
-      </form>
-    </div>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
