@@ -41,3 +41,8 @@ button{
     color: #F9F0E0;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
+
+#result {
+    font-size: 1.5em;
+    font-weight: bold;
+}

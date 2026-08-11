@@ -6,9 +6,15 @@ let temp;
 
 function convert() {
     if (toFahrenheit.checked){
+        temp = Number(textBox.value);
+        temp = temp * 9 / 5 + 32;
+        result.textContent = temp.toFixed(1) + "°F"
 
     }
     else if (toCelcius.checked){
+        temp = Number(textBox.value);
+        temp = (temp -35) * (5/9);
+        result.textContent = temp.toFixed(1) + "°C"
 
     }
     else {
